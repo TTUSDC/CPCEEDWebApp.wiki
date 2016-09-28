@@ -1,3 +1,3 @@
 # React.js
 
-[React tutorial] (https://facebook.github.io/react/docs/tutorial.html)
+[React Tutorial] (https://facebook.github.io/react/docs/tutorial.html)
