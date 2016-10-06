@@ -7,4 +7,5 @@ TLDR - If you're going to use an IDE, use WebStorm.
 For people who are not already familiar with development on a text editor, WebStorm is the recommended development environment for this project. WebStorm has a lot of powerful tools that will make life easier, such as Git integration and code completion.
 
 [WebStorm - free for students](https://www.jetbrains.com/webstorm/)
+
 [Atom - open source](https://atom.io/)
