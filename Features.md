@@ -1,5 +1,2 @@
 # To Be Implemented
-
-
-
 # Potential
