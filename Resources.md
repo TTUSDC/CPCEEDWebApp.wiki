@@ -1,6 +1,7 @@
 This page will act as a collection of resources to be used by both the front-end and back-end webapp teams.
 
 # General Resources
+
 ## Git
 [git - the simple guide](http://rogerdudler.github.io/git-guide/)
 
@@ -10,12 +11,14 @@ This page will act as a collection of resources to be used by both the front-end
 [You Don't Know Javascript](https://github.com/getify/You-Dont-Know-JS)
 
 # Front End Resources
+
 ## React.js
 [Official React Tutorial] (https://facebook.github.io/react/docs/tutorial.html)
 
 [ReactJS Program] (http://www.reactjsprogram.com/)
 
 # Back End Resources
+
 ## NodeJS
 [Why The Hell Would I Use NodeJS?](https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js)
 
