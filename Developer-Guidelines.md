@@ -12,7 +12,7 @@ If these words/phrases didn't make sense to you _(commit,push,branch,pull reques
 
 
 
-# IDE
+# Development Environment
 
 **The only IDE that should be used on this project is WebStorm**. If you don't want to use WebStorm, then you should use a text editor such as Atom.
 
