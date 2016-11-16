@@ -12,12 +12,19 @@ This page will act as a collection of resources to be used by both the front-end
 
 # Front End Resources
 
-## React.js
-[Official React Tutorial] (https://facebook.github.io/react/docs/tutorial.html)
+## Start Here
+[Official React Tutorial] (https://facebook.github.io/react/docs/tutorial.html) - learn the basics of React
 
+[Setting Up a React, ES6, and Webpack Project] (https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Setting-Up-A-React-ES6-Webpack-Project) - learn about the tools that were used to set up this project
+
+[React Router Tutorial] (https://github.com/reactjs/react-router-tutorial) - learn the basics of react-router
+
+## React.js
 [ReactJS Program] (http://www.reactjsprogram.com/)
 
 [re-base] (https://github.com/tylermcginnis/re-base) - a module that helps connect a React app to a Firebase back end.
+
+[The Purpose of index.js] (http://stackoverflow.com/questions/5364928/node-js-require-all-files-in-a-folder)
 
 ## React Router
 [React Router Homepage] (https://github.com/ReactTraining/react-router)
