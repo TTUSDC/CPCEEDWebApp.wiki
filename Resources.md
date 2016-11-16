@@ -16,3 +16,17 @@ This page will act as a collection of resources to be used by both the front-end
 [Official React Tutorial] (https://facebook.github.io/react/docs/tutorial.html)
 
 [ReactJS Program] (http://www.reactjsprogram.com/)
+
+[re-base] (https://github.com/tylermcginnis/re-base) - a module that helps connect a React app to a Firebase back end.
+
+## React Router
+[React Router Homepage] (https://github.com/ReactTraining/react-router)
+
+[Composing Routes in React Router] (http://randycoulman.com/blog/2016/02/02/composing-routes-in-react-router/) - this article has information on how to split routing into multiple files.
+
+[Huge Apps Example] (https://github.com/ReactTraining/react-router/tree/master/examples/huge-apps) - this repository has an example of the way the code for this project is structured.
+
+## Style
+[css-modules] (https://github.com/gajus/react-css-modules)
+
+[Sass] (http://sass-lang.com/)
