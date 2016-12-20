@@ -1,1 +1,1 @@
-Welcome to the webapp-frontend wiki!
+Welcome to the wiki for the CPCEED web app!
