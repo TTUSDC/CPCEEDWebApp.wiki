@@ -49,7 +49,7 @@ We though it may be more engaging and convenient for members if we had a system 
 - Name of outreach event.
 * FIRST Outreach activities require that you coordinate & check-in with Patty Rodriguez or Jamie Perez, thus no additional information is needed
  
-## Community Involvement Activities 1
+## Community Involvement Activities: 1
 - Name of organization/group with whom activity took place
 - Location where service was provided.
 - Date
@@ -64,13 +64,14 @@ We though it may be more engaging and convenient for members if we had a system 
 ## Mentor Meetings: 2
 - Date of Meeting
  
-## University Career Center Events: 1
+## University Career Center Testing & Events: 1
+### Events
 - Title of activity
 - Confirmation of participation from UCC event organizers (separate email)
 
-##  University Career Center Testing : 1
+### Testing
 - Copy of your results (separate email)
 Prefer confidential results? Then please provide email confirmation of completion from UCC staff.(separate email)
             
-## FYS / SYS / SSS Activities & Workshops
+### FYS / SYS / SSS Activities & Workshops
 - Provide email confirmation of participation from FYS/SYS event organizers. (separate email)
