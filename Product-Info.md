@@ -31,6 +31,7 @@ We though it may be more engaging and convenient for members if we had a system 
 # Events
 - Minimum for scholarship consideration per category noted below. Students must meet all category minimum requirements for consideration (15pts total).
 - Categories are fixed.
+
 ## FIRST Program Workshops, Presentations, & Socials: 3
 - Name of workshop/presentation/social
 * Attendance to FIRST workshops, presentations, and socials require a signature in the sign-in sheet/s provided. Sign-ins are proof of attendance & no additional information is needed.
