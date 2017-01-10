@@ -9,9 +9,9 @@ Currently members are emailing the coordinators on their activities at the end o
 We though it may be more engaging and convenient for members if we had a system where they are able to report their activities under the appropriate categories through an app as they go (which would address both issues). We are especially interested in this for the FIRST program. 
 
 # Features
-- a calendar and/or announcement board
-- a way for activities to be pending until approved by program coordinators
-- a way to allow only members to access the activity logging system, while allowing all to see the calendar/announcement board.
+- A calendar and/or announcement board
+- A way for activities to be pending until approved by program coordinators
+- A way to allow only members to access the activity logging system, while allowing all to see the calendar/announcement board
 
 # User Roles
 
@@ -19,12 +19,12 @@ We though it may be more engaging and convenient for members if we had a system 
 - Can create FIRST Program & EOC events
 
 ## Mentor
-- Think "super students". 
+- Think "super students"
 - Allowed to create events with mentees
 
 ### Mentor Teams:
-- 4 students 
-- 1 mentor  
+- 4 students
+- 1 mentor
 
 ## Student
 
@@ -51,10 +51,10 @@ We though it may be more engaging and convenient for members if we had a system 
  
 ## Community Involvement Activities: 1
 - Name of organization/group with whom activity took place
-- Location where service was provided.
+- Location where service was provided
 - Date
 - 1-2 sentences about the activities performed or picture confirmation
-*These is info you’ll want to add to your resume
+* These is info you’ll want to add to your resume
  
 ## Other College of Engineering Workshops & Engineering Company Info Sessions: 1
 - Workshop/Presentation Title (if applicable)
@@ -74,4 +74,4 @@ We though it may be more engaging and convenient for members if we had a system 
 Prefer confidential results? Then please provide email confirmation of completion from UCC staff.(separate email)
             
 ### FYS / SYS / SSS Activities & Workshops
-- Provide email confirmation of participation from FYS/SYS event organizers. (separate email)
+- Provide email confirmation of participation from FYS/SYS event organizers (separate email)
