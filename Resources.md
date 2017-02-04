@@ -22,7 +22,9 @@ This page will act as a collection of resources to be used by both the front-end
 ## React.js
 [ReactJS Program] (http://www.reactjsprogram.com/)
 
-[re-base] (https://github.com/tylermcginnis/re-base) - a module that helps connect a React app to a Firebase back end.
+[react-redux] (https://github.com/reactjs/react-redux)
+
+[firebase] (https://firebase.google.com/docs/web/setup)
 
 [The Purpose of index.js] (http://stackoverflow.com/questions/5364928/node-js-require-all-files-in-a-folder)
 
