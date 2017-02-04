@@ -33,10 +33,10 @@ This page will act as a collection of resources to be used by both the front-end
 
 [Huge Apps Example] (https://github.com/ReactTraining/react-router/tree/master/examples/huge-apps) - this repository has an example of the way the code for this project is structured.
 
-## Style
+## UI
 [css-modules] (https://github.com/gajus/react-css-modules)
 
-[Sass] (http://sass-lang.com/)
+[grommet] (https://grommet.github.io/)
 
 ## Testing
 [Mobile Device Emulation on Chrome] (https://developers.google.com/web/tools/chrome-devtools/device-mode/) - Because of the way this project's production environment is set up, it will be difficult to test on actual mobile devices. This page has information on how to change device emulation settings in Chrome DevTools.
