@@ -18,7 +18,7 @@ We are especially interested in this for the FIRST program.
 # Features
 
 ## Minimum Viable Product (MVP)
-This the minimum required to get the app operational.
+This is the minimum required to get the app operational.
 It isn't what we would want to release to the public, but we would be able to start testing.
 
 - Events (FIRST Program & EOC Events)
