@@ -63,9 +63,13 @@ It isn't what we would want to release to the public, but we would be able to st
 - Minimum for scholarship consideration per category noted below. Students must meet all category minimum requirements for consideration (15pts total).
 - Categories are fixed.
 
-## FIRST Program Workshops, Presentations, & Socials: 3
-- Name of workshop/presentation/social
-* Attendance to FIRST workshops, presentations, and socials require a signature in the sign-in sheet/s provided. Sign-ins are proof of attendance & no additional information is needed.
+## FIRST Program Workshops: 3
+- Name of workshop
+- Attendance to FIRST workshops requires a signature in the sign-in sheet(s) provided. Sign-ins are proof of attendance & no additional information is needed
+
+## FIRST Program Presentations & Socials: 1
+- Name of presentation/social
+- Attendance to FIRST presentations and socials requires a signature in the sign-in sheet(s) provided. Sign-ins are proof of attendance & no additional information is needed
 
 ## Professor Meetings: 4
 - Professor’s Name
@@ -92,7 +96,7 @@ It isn't what we would want to release to the public, but we would be able to st
 - Presenter/Company Name
 - 1-2 sentences about the workshop/presentation
 
-## Mentor Meetings: 2
+## Mentor Meetings: 1
 - Date of Meeting
 
 ## University Career Center Testing & Events: 1
@@ -106,3 +110,7 @@ It isn't what we would want to release to the public, but we would be able to st
 
 ### FYS / SYS / SSS Activities & Workshops
 - Provide email confirmation of participation from FYS/SYS event organizers (separate email)
+
+## Other
+- There is no minimum requirement for this category
+- Helps with events that may not fit under the other categories but can still count
