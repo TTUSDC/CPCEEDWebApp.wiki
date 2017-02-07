@@ -45,6 +45,8 @@ It isn't what we would want to release to the public, but we would be able to st
 
 - Events
     - RSVP
+        - Notify users of changes to the event (location, time, etc)
+        - Analytics (RSVP'd vs attended)
 - Activity Reports
     - Reports for events can be approved all at once
     - Individual reports are approved one-by-one
