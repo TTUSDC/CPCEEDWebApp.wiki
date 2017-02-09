@@ -1,5 +1,15 @@
 **Note**: This page needs to stay in **sync** with the [Database Schema Reference Page](https://github.com/TTUSDC/CPCEEDWebAppBackend/wiki/Database-Schema-Reference)
-# Event
+
+
+# Contents
+1. [Activity & Event points](#activity--event-points)
+2. [Users](#users)
+3. [Events](#events)
+4. [Reports](#reports)
+
+# Activity & Event points
+# Users
+# Events
 
 Events would be stored in the `events` object.
 When a student user loads the "Events" page, the `events` object would be queried for both events created by coordinators and events created by their mentor.
@@ -30,8 +40,8 @@ When a coordinator user loads the page, all events would be displayed.
     - Images related to the event
     - Give students more information to use when deciding whether they want to attend an event
 
-# Report
 
+# Reports
 Reports would be stored in the `reports` object.
 When a student user loads the "Activity" page, the `reports` object would be queried for reports that are associated with their UID.
 When a coordinator user loads the "Pending Reports" page, the `reports` object would be queried for unapproved reports.
