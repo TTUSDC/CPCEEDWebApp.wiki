@@ -1,3 +1,4 @@
+**Note**: This page needs to stay in **sync** with the [Database Schema Reference Page](https://github.com/TTUSDC/CPCEEDWebAppBackend/wiki/Database-Schema-Reference)
 # Event
 
 Events would be stored in the `events` object.
