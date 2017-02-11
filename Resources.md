@@ -17,7 +17,9 @@ This page will act as a collection of resources to be used by both the front-end
 
 [React Router Tutorial] (https://github.com/reactjs/react-router-tutorial) - learn the basics of react-router
 
-[react-redux] (https://github.com/reactjs/react-redux) - this project uses Redux to manage authentication state, among other things. It is absolutely vital that you understand how to read from and write to the Redux store.
+[Redux] (http://redux.js.org/docs/introduction/index.html) - this project uses Redux to manage authentication state, among other things. It is absolutely vital that you understand how to read from and write to the Redux store.
+
+[react-redux] (https://github.com/reactjs/react-redux) - react-redux contains the official react bindings for Redux. This includes `connect`, which connects a React component to the Redux store.
 
 [firebase] (https://firebase.google.com/docs/web/setup) - at least for now, this project uses a firebase back end. Everyone working on this project should know how to use the firebase web API.
 
