@@ -21,6 +21,8 @@ This page will act as a collection of resources to be used by both the front-end
 
 [firebase] (https://firebase.google.com/docs/web/setup) - at least for now, this project uses a firebase back end. Everyone working on this project should know how to use the firebase web API.
 
+[Higher-Order Components] (https://facebook.github.io/react/docs/higher-order-components.html) - The method we use to block users from accessing certain components involves higher-order components (HOCs), so everyone should be aware of how they function.
+
 ## React.js
 [ReactJS Program] (http://www.reactjsprogram.com/)
 
