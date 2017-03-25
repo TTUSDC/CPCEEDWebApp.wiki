@@ -46,3 +46,11 @@ This page will act as a collection of resources to be used by both the front-end
 
 ## Testing
 [Mobile Device Emulation on Chrome] (https://developers.google.com/web/tools/chrome-devtools/device-mode/) - Because of the way this project's production environment is set up, it will be difficult to test on actual mobile devices. This page has information on how to change device emulation settings in Chrome DevTools.
+
+[Mocha] (https://mochajs.org/) - This is the test framework. It provides structure for unit tests.
+
+[Chai] (http://chaijs.com/) - This is the assertion library.
+
+[Enzyme] (http://airbnb.io/enzyme/) - This is tool used to work with React components.
+
+[Sinon] (http://sinonjs.org/) - This is a function spying, stubbing, and mocking library.
