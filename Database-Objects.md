@@ -36,9 +36,6 @@ When a coordinator user loads the page, all events would be displayed.
 - Description
     - An explanation of what the event is about
     - Give students more information to use when deciding whether they want to attend an event
-- Images
-    - Images related to the event
-    - Give students more information to use when deciding whether they want to attend an event
 
 
 # Reports
